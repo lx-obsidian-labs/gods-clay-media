@@ -4,6 +4,25 @@
 
 This repository contains image assets, including sequentially named `african-intelligence-*.jpg` files. It is an **asset collection**, not an application or a software release.
 
+## Filename inventory
+
+The root contains these numbered JPEG series:
+
+| Filename prefix | Files |
+|---|---:|
+| `african-intelligence-` | 32 (`01`–`32`) |
+| `gods-clay-` | 32 (`01`–`32`) |
+| `goodbooks-` | 32 (`01`–`32`) |
+| `main-plug-` | 32 (`01`–`32`) |
+| `mr-cover-` | 32 (`01`–`32`) |
+| `post-` | 30 (`01`–`30`) |
+| `therealapostle-` | 32 (`01`–`32`) |
+| `villa-fragrances-` | 32 (`01`–`32`) |
+| `zeus-marketing-` | 32 (`01`–`32`) |
+| `zeus-phone-` | 32 (`01`–`32`) |
+
+This inventory describes filenames only; it does not identify image content, ownership, approval or reuse rights.
+
 ## Usage and provenance
 
 - Confirm ownership and permission to publish, reproduce or modify each image before reuse.
