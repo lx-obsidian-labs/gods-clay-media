@@ -1,5 +1,7 @@
 # God's Clay Media — Campaign Artwork
 
+**Documentation:** [Documentation index](docs/DOCS_INDEX.md)
+
 **Media and campaign asset repository | LX Obsidian Labs**
 
 This repository contains image assets, including sequentially named `african-intelligence-*.jpg` files. It is an **asset collection**, not an application or a software release.
